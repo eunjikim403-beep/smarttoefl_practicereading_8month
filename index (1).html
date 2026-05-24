@@ -1,0 +1,1589 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Smart TOEFL Reading SET 1-5</title><style>:root{--teal:#117c80;--dark:#064f52;--soft:#e8f6f5;--line:#d7e7e6;--text:#17282b;--muted:#647376;--wrong:#b23b3b;--correct:#247a3b;--bg:#f4faf9}*{box-sizing:border-box}body{margin:0;height:100vh;overflow:hidden;background:var(--bg);color:var(--text);font-family:"Malgun Gothic","Segoe UI",Arial,sans-serif}button,input{font:inherit}header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:var(--dark);color:#fff}.brand{min-width:230px;font-size:18px;font-weight:800}.title{position:absolute;left:50%;transform:translateX(-50%);font-size:25px;font-weight:900;font-style:italic;white-space:nowrap}.top-actions{min-width:320px;display:flex;align-items:center;justify-content:flex-end;gap:8px}.status{font-weight:800;white-space:nowrap}.top-button{min-width:78px;height:36px;border:1px solid rgba(255,255,255,.22);border-radius:6px;background:rgba(255,255,255,.1);color:#fff;font-weight:900;cursor:pointer}.top-button:hover{background:rgba(255,255,255,.18)}button:disabled{opacity:.45;cursor:default}.layout{display:grid;grid-template-columns:minmax(360px,52%) minmax(360px,48%);height:calc(100vh - 72px)}.passage,.question{min-width:0;height:100%;overflow-y:auto;background:#fff}.passage{border-right:1px solid var(--line);padding:28px 34px 60px}.question{padding:28px 34px 60px}.meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:14px;font-weight:800;margin-bottom:16px}h1,h2{margin:0;color:var(--dark)}h1{font-size:25px;margin-bottom:18px}h2{font-size:22px;margin-bottom:16px;line-height:1.35}.passage-text{font-size:18px;line-height:1.82}.passage-text p{margin:0 0 20px}.blank{display:inline-block;color:var(--dark);font-weight:900;letter-spacing:2px}.card{border:1px solid var(--line);border-radius:8px;padding:22px;background:#fff;box-shadow:0 8px 22px rgba(9,91,93,.06)}.qno{color:var(--teal);font-size:14px;font-weight:900;margin-bottom:8px}.choice{width:100%;min-height:48px;display:grid;grid-template-columns:34px 1fr;align-items:center;gap:10px;margin-top:10px;padding:10px 14px;border:1px solid var(--line);border-radius:7px;background:#fbfdfd;color:var(--text);text-align:left;cursor:pointer}.choice:hover,.choice.selected{border-color:var(--teal);background:var(--soft)}.letter{width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--soft);color:var(--dark);font-weight:900}input.answer-input{width:100%;height:48px;margin-top:8px;padding:0 14px;border:1px solid var(--line);border-radius:7px;font-size:18px}.controls{display:flex;justify-content:space-between;gap:10px;margin-top:18px}.action{min-width:96px;min-height:40px;border:0;border-radius:6px;background:var(--teal);color:#fff;font-weight:900;cursor:pointer}.secondary{background:#edf5f4;color:var(--dark);border:1px solid var(--line)}.screen,.result{display:none}.screen.show,.result.show{display:block}.quiz.hide{display:none}.screen{text-align:center;padding:36px 10px}.screen h2{font-size:28px;margin-bottom:14px}.screen p{margin:0 auto 24px;max-width:560px;color:var(--muted);font-size:17px;line-height:1.7}.passage-menu{margin:20px auto 0;max-width:760px;text-align:left}.menu-title{margin:0 0 10px;color:var(--dark);font-size:16px;font-weight:900}.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}.menu-button{min-height:54px;border:1px solid var(--line);border-radius:7px;background:#fbfdfd;color:var(--text);padding:9px 11px;text-align:left;cursor:pointer}.menu-button:hover{border-color:var(--teal);background:var(--soft)}.menu-button strong{display:block;color:var(--dark);font-size:14px}.menu-button span{display:block;color:var(--muted);font-size:12px;margin-top:3px}.set-block{border:1px solid var(--line);border-radius:8px;background:#fff;padding:10px}.set-block h3{margin:0 0 8px;color:var(--dark);font-size:15px}.set-buttons{display:grid;gap:7px}.menu-button.set-start{background:var(--soft);font-weight:900}.summary{padding:18px;border-radius:8px;background:var(--soft);border:1px solid var(--line);color:var(--dark);font-size:20px;font-weight:900;margin-bottom:18px;line-height:1.6}.result-item{padding:15px 0;border-top:1px solid var(--line);line-height:1.55}.ok{color:var(--correct);font-weight:900}.bad{color:var(--wrong);font-weight:900}@media(max-width:860px){body{height:auto;overflow:auto}header{height:auto;min-height:72px;flex-direction:column;align-items:flex-start;gap:6px;padding:14px 18px}.brand{min-width:0}.title{position:static;transform:none;font-size:22px}.top-actions{min-width:0;justify-content:flex-start;flex-wrap:wrap}.layout{height:auto;grid-template-columns:1fr}.passage{border-right:0;border-bottom:1px solid var(--line)}.passage,.question{height:auto;overflow:visible;padding:22px 18px}}</style></head><body><header><div class="brand">동성로YBM 스마트토플 김은지</div><div class="title">Smart Toefl Reading</div><div class="top-actions"><button class="top-button" id="topMenu">Menu</button><button class="top-button" id="topPrev">Back</button><button class="top-button" id="topNext">Next</button><div class="status" id="status">Ready</div></div></header><main class="layout"><section class="passage"><div class="meta"><span id="sectionLabel">Ready</span><span id="passageLabel">Start</span></div><h1 id="passageTitle"></h1><div class="passage-text" id="passageText"></div></section><section class="question"><div class="meta"><span>Smart Toefl Reading</span><span id="progress">Before start</span></div><div class="card"><div class="quiz hide" id="quiz"><div class="qno" id="qno"></div><h2 id="questionText"></h2><div id="answerArea"></div><div class="controls"><button class="action secondary" id="prev">Back</button><button class="action" id="next">Next</button></div></div><div class="screen show" id="startScreen"><h2>동성로YBM 스마트토플 김은지</h2><p>Smart Toefl Reading</p><p>Practice SET 1 to SET 5 one by one. Each SET has a 15-minute time limit.</p><div class="passage-menu"><div class="menu-title">Jump to a SET</div><div class="menu-grid" id="passageMenu"></div></div></div><div class="screen" id="finishScreen"><h2>Finished</h2><p>You have reached the end of the reading practice. Check your answers when you are ready.</p><button class="action" id="showAnswers">Check Answers</button></div><div class="result" id="result"><h2>Reading Result</h2><div class="summary" id="summary"></div><div id="resultList"></div><div class="controls"><button class="action secondary" id="review">Restart</button></div></div></div></section></main><script>const DATA={
+  "passages": {
+    "set1_internet": {
+      "section": "SET 1",
+      "label": "Questions 1-10",
+      "title": "The Internet",
+      "html": "<p>The rise of the internet has made sharing information easier than ever before. Ea<span class=\"blank\">__</span> time w<span class=\"blank\">_</span> browse, po<span class=\"blank\">__</span>, or sh<span class=\"blank\">__</span> online, o<span class=\"blank\">__</span> data le<span class=\"blank\">____</span> a dig<span class=\"blank\">____</span> trace. Comp<span class=\"blank\">_____</span> use th<span class=\"blank\">__</span> information to imp<span class=\"blank\">____</span> services or advertise products, but it also raises concerns about privacy. Learning how to manage passwords, settings, and permissions helps people protect their personal information. In a connected world, privacy depends as much on awareness as on technology.</p>"
+    },
+    "set2_moving": {
+      "section": "SET 2",
+      "label": "Questions 1-10",
+      "title": "Moving to a New Country",
+      "html": "<p>Moving to a new country often forces people to rethink how they express themselves. Beha<span class=\"blank\">_____</span> that fe<span class=\"blank\">__</span> natural i<span class=\"blank\">_</span> one cul<span class=\"blank\">____</span>, such a<span class=\"blank\">_</span> how cl<span class=\"blank\">___</span> to st<span class=\"blank\">___</span> or wh<span class=\"blank\">__</span> to sp<span class=\"blank\">___</span>, can se<span class=\"blank\">__</span> unusual in another. At first, these differences may cause confusion or even embarrassment, but over time they teach flexibility. People who learn to notice subtle social cues often discover that understanding others more clearly also changes how they see themselves.</p>"
+    },
+    "set3_shift": {
+      "section": "SET 3",
+      "label": "Questions 1-10",
+      "title": "The Shift to Farming",
+      "html": "<p>The shift from hunting to farming transformed early human life. Pe<span class=\"blank\">____</span> began pla<span class=\"blank\">_____</span> seeds a<span class=\"blank\">__</span> raising ani<span class=\"blank\">____</span> instead o<span class=\"blank\">_</span> moving cons<span class=\"blank\">______</span> in se<span class=\"blank\">____</span> of fo<span class=\"blank\">__</span>. With rel<span class=\"blank\">_____</span> harvests, vil<span class=\"blank\">_____</span> grew, and families could settle in one place. This stability encouraged cooperation and the exchange of ideas among neighbors. Over time, farming not only provided food but also created the foundations for organized society and cultural progress.</p>"
+    },
+    "set4_smell": {
+      "section": "SET 4",
+      "label": "Questions 1-10",
+      "title": "Smell",
+      "html": "<p>Our sense of smell allows us to detect thousands of different scents. Wh<span class=\"blank\">__</span> we bre<span class=\"blank\">____</span> in, ti<span class=\"blank\">__</span> molecules tr<span class=\"blank\">____</span> through t<span class=\"blank\">__</span> nose a<span class=\"blank\">__</span> reach spe<span class=\"blank\">____</span> cells th<span class=\"blank\">__</span> send sig<span class=\"blank\">____</span> to the br<span class=\"blank\">___</span>. Smell can trigger memories, emotions, and even hunger in an instant. Because of this close link to memory, a familiar scent can make someone recall a person or place from years ago. Scientists continue to study smell to understand how it influences behavior and emotional well-being in everyday life.</p>"
+    },
+    "set5_decisions": {
+      "section": "SET 5",
+      "label": "Questions 1-10",
+      "title": "Decisions",
+      "html": "<p>People make countless decisions every day, from simple choices to major life plans. Of<span class=\"blank\">___</span>, the mi<span class=\"blank\">__</span> uses shor<span class=\"blank\">_____</span> to de<span class=\"blank\">____</span> quickly wit<span class=\"blank\">____</span> analyzing ev<span class=\"blank\">___</span> detail. Th<span class=\"blank\">___</span> shortcuts sa<span class=\"blank\">__</span> time b<span class=\"blank\">__</span> can al<span class=\"blank\">__</span> lead to mistakes when emotions take over. Slowing down and considering different viewpoints helps create more balanced decisions. Over time, experience teaches people when to trust their instincts and when to pause for deeper thought. Good judgment is not about speed - it's about matching action to the situation.</p>"
+    },
+    "set1_library_hours": {
+      "section": "SET 1",
+      "label": "Questions 11-12",
+      "title": "Library Study Room Notice",
+      "html": "<p><strong>Subject: Library Study Room Notice</strong></p><p>Dear Students,</p><p>The university library will extend its study room hours during final exam week. Beginning next Monday, group study rooms on the second floor will remain open until midnight.</p><p>Students must reserve a room online before using it. Each reservation is limited to two hours so that more students can use the space.</p><p>Please remember to leave the room clean and return any borrowed markers to the front desk.</p><p>Thank you,<br>Library Services</p>"
+    },
+    "set1_cafe_discount": {
+      "section": "SET 1",
+      "label": "Questions 13-14",
+      "title": "Campus Cafe Discount",
+      "html": "<p><strong>Subject: Campus Cafe Discount</strong></p><p>Hello Everyone,</p><p>To celebrate the opening of the new campus cafe, all students can receive a 20 percent discount on drinks this Friday.</p><p>To get the discount, please show your student ID when ordering. The offer is available only between 9:00 A.M. and 3:00 P.M.</p><p>The cafe is located next to the student center, across from the main bookstore.</p><p>We hope to see you there,<br>Campus Dining Team</p>"
+    },
+    "set1_customer_hotline": {
+      "section": "SET 1",
+      "label": "Questions 15-16",
+      "title": "Customer Service Hotline",
+      "html": "<p><strong>Customer Service Hotline</strong></p><p>The customer service hotline will operate under new hours beginning October 3.</p><p>Representatives will be available from 9:00 a.m. to 6:00 p.m., Monday through Saturday.</p><p>Although the schedule has been extended by one hour each evening, Sunday service will remain unavailable.</p><p>Customers are encouraged to use the online help form outside business hours.</p>"
+    },
+    "set2_lab_schedule_update": {
+      "section": "SET 2",
+      "label": "Questions 11-12",
+      "title": "Computer Lab Schedule Update",
+      "html": "<p><strong>Computer Lab Schedule Update</strong></p><p>The computer lab in Carter Hall will follow a temporary schedule next week while new software is installed on all desktop computers.</p><p>From Monday through Wednesday, the lab will open at 11:00 A.M. instead of 8:00 A.M.</p><p>Students who need to print assignments before 11:00 A.M. may use the printers in the main library.</p><p>Regular lab hours will resume on Thursday morning.</p>"
+    },
+    "set2_science_fair_messages": {
+      "section": "SET 2",
+      "label": "Questions 13-15",
+      "title": "Science Fair Planning Messages",
+      "html": "<p><strong>Science Fair Planning Messages</strong></p><p><strong>Lena Ortiz (3:15 P.M.)</strong> Hi team, we need to finish the display plan for Friday's science fair before the end of today.</p><p><strong>Owen Park (3:18 P.M.)</strong> I have already picked up the poster boards from the supply office.</p><p><strong>Nadia Brooks (3:20 P.M.)</strong> Great. I can organize the experiment materials, but I still need someone to check whether the batteries for the model are working.</p><p><strong>Owen Park (3:22 P.M.)</strong> I can test them after class. If they are weak, I'll buy new ones tomorrow morning.</p><p><strong>Lena Ortiz (3:25 P.M.)</strong> Thanks, Owen. That should help us avoid problems during the demonstration.</p>"
+    },
+    "set3_workshop_confirmation": {
+      "section": "SET 3",
+      "label": "Questions 11-12",
+      "title": "Workshop Registration Confirmation",
+      "html": "<p><strong>Subject: Workshop Registration Confirmation</strong></p><p>Dear Mr. Lee,</p><p>Your registration for the academic writing workshop on September 14 has been confirmed.</p><p>The workshop will begin at 10:30 A.M. in Room 205 of the Student Learning Center.</p><p>Please bring your laptop and a printed copy of one essay draft.</p><p>Light snacks will be provided, but participants should bring their own lunch.</p><p>Sincerely,<br>Grace Miller</p>"
+    },
+    "set3_art_room_notice": {
+      "section": "SET 3",
+      "label": "Questions 13-14",
+      "title": "Art Room Maintenance Notice",
+      "html": "<p><strong>Art Room Maintenance Notice</strong></p><p>The art room on the first floor will be closed all day on Tuesday, April 9, while workers replace several damaged sinks and clean the ventilation system.</p><p>Students who need to complete painting projects should use the temporary workspace in Room 214.</p><p>Extra brushes, paper towels, and water containers will be available near the entrance of the temporary room.</p><p>The regular art room is expected to reopen on Wednesday morning.</p>"
+    },
+    "set3_greenpack_messages": {
+      "section": "SET 4",
+      "label": "Questions 11-13",
+      "title": "GreenPack Order Update Messages",
+      "html": "<p><strong>GreenPack Order Update Messages</strong></p><p><strong>Maya Collins (10:15 A.M.)</strong> Hi team. The shipment of GreenPack lunch boxes has been held at the regional warehouse because several cartons need to be relabeled.</p><p><strong>Daniel Cho (10:18 A.M.)</strong> I can contact the school cafeteria clients and explain that their orders will arrive one business day later than expected.</p><p><strong>Maya Collins (10:20 A.M.)</strong> Thanks, Daniel. Please make it clear that the products are not damaged. The delay is only related to the labeling requirement.</p><p><strong>Rina Patel (10:23 A.M.)</strong> Should I temporarily change the product page so customers see a notice before placing new orders?</p><p><strong>Maya Collins (10:25 A.M.)</strong> Yes. Add a short note saying that new orders will be processed after the warehouse releases the shipment tomorrow afternoon.</p><p><strong>Daniel Cho (10:28 A.M.)</strong> I will also prepare a brief response for customer service in case people ask why tracking numbers have not been updated.</p>"
+    },
+    "set3_safety_training_confirmation": {
+      "section": "SET 4",
+      "label": "Questions 14-15",
+      "title": "Safety Training Confirmation",
+      "html": "<p><strong>Subject: Safety Training Confirmation</strong></p><p>Dear Mr. Alvarez,</p><p>Your registration for the laboratory safety training on November 6 has been approved.</p><p>The session will begin at 1:30 P.M. in Science Building Room 118 and is expected to last about two hours.</p><p>Please bring your employee ID card and complete the short online questionnaire before attending.</p><p>Protective goggles will be provided during the training, but participants should wear closed-toe shoes.</p><p>Sincerely,<br>Helen Brooks</p>"
+    },
+    "set5_hotel_request_email": {
+      "section": "SET 5",
+      "label": "Questions 11-12",
+      "title": "Hotel Reservation Change Email",
+      "html": "<p><strong>To:</strong> Eva Parker &lt;e.parker@pmail.com&gt;</p><p><strong>From:</strong> Brett Lewis &lt;customerservice@cvhotel.com&gt;</p><p><strong>Date:</strong> May 27</p><p><strong>Subject:</strong> Re: Request</p><p>Dear Ms. Parker,</p><p>We were able to make the change you requested. You now have a suite instead of a deluxe room during your upcoming stay from June 1 to 8. The cost is $45 more per night than what you originally paid. Please take care of the difference at check-in.</p><p>Sincerely,<br>Brett Lewis</p>"
+    },
+    "set5_riverside_fun_run": {
+      "section": "SET 5",
+      "label": "Questions 13-15",
+      "title": "Riverside Fun Run Post",
+      "html": "<p><strong>City of Riverside @RiversideCity | April 21</strong></p><p>The big day is quickly approaching. Only 14 days until the 52nd Riverside Fun Run! Are you ready?</p><p>The annual race is open to everyone who wishes to participate, whether they want to run, walk, or roll. Participants can choose the 5K or 10K course or the full marathon. Separate winners will be awarded trophies for each race and all who take part will receive a participation certificate, water bottle, and a t-shirt.</p><p>But you do not have to race to have fun. We will also have live music, a local vendor showcase, and a special play area for children.</p><p>Events start at City Hall at 8 A.M. on May 5.</p><p>Registration is open until April 30.</p><p>Registration fee: $25</p><p>All proceeds raised from the event will support city programs providing food for children, seniors, and families in need.</p>"
+    },
+    "set1_urban_sanitation": {
+      "section": "SET 1",
+      "label": "Questions 17-21",
+      "title": "Urban Sanitation Reforms",
+      "html": "<p>Urban sanitation dates back thousands of years; the Romans built aqueducts to bring in fresh water and drains to remove wastewater. However, by the Middle Ages, many European towns relied on pits and open gutters to store waste. As European cities grew overcrowded from industrialization in the nineteenth century, waste flowed into rivers and turned water sources foul and fueled epidemics.</p><p>A turning point came in London in 1854. Physician John Snow mapped cholera cases and traced the outbreak to a pump. He persuaded officials to remove the pump handle to restrict water access until the contamination could be addressed. This step reduced further exposure. Snow’s evidence-based method in identifying the contamination source utilized careful observation and conclusive proof, and it changed public health discourse.</p><p><strong>A</strong> Around the same time, engineer Joseph Bazalgette designed modern sewers but had not yet implemented his plans. <strong>B</strong> During the Great Stink of 1858, warm weather made the River Thames reek. <strong>C</strong> This accelerated the funding and construction of Bazalgette’s sewer system. <strong>D</strong> The system reduced the threat of disease, contributed to cleaner city air, and inspired similar reforms in other cities. Modern sanitation rests on these reforms, linking science, policy, and engineering.</p>"
+    },
+    "set2_roaring_twenties": {
+      "section": "SET 2",
+      "label": "Questions 16-20",
+      "title": "The Roaring Twenties",
+      "html": "<p>The Roaring Twenties refers to the decade following World War I, from 1920 to 1929, in the United States. This period was characterized by rapid economic expansion, rising urban incomes, and the broad diffusion of consumer goods.</p>\n<p>The decade played a central role in the creation of a consumer economy based on mass production, advertising, and credit. Factories increased production, allowing goods such as automobiles, household appliances, and radios to become widely available. The growth of installment credit encouraged mass consumption, and low interest rates fueled construction, home purchases, and investment. The widespread availability of affordable automobiles and installment plans directly facilitated the growth of suburbs, as workers could now easily commute and afford homes outside the urban centers.</p>\n<p>However, it also brought about major vulnerabilities: rising household and corporate debt, inadequate financial safeguards, and widespread speculation. Consumer prices for many goods declined, but farmers faced falling crop values and mounting debt, leaving many rural families behind. Immigration restrictions and weakened labor unions reshaped the workforce. The prohibition of alcohol impacted tax revenue, while limited government oversight created weaknesses in banks and financial markets. In addition, social divisions increased as income and regional inequalities widened and racial violence intensified.</p>"
+    },
+    "set3_library_of_congress": {
+      "section": "SET 3",
+      "label": "Questions 15-18",
+      "title": "The U.S. Library of Congress",
+      "html": "<p>The Library of Congress is the largest library in the world and the unofficial national library of the United States. Several key moments contributed to its creation.</p>\n<p>America's early leaders were classically educated readers who believed books and knowledge were crucial to maintaining a democracy. So, when Washington, D.C. became the nation's capital in 1790, the groundwork was laid for the establishment of a library. It was officially founded in 1800. Its initial collection was housed in a chamber within the newly built Capitol Building.</p>\n<p>Unfortunately, the Capitol building was attacked during the War of 1812 between the United States and the British Empire. Thomas Jefferson, one of the early leaders, subsequently offered to sell the government his personal collection of over 6,000 books. This decision inspired the Library to adopt its own mission to become a universal repository of books. Furthermore, in 1870, it became the home of the U.S. Copyright Office, which allowed it to continuously grow its collection of published material.</p>\n<p>As the twentieth century dawned, the Library of Congress became a national institution for all Americans, making its resources accessible to all citizens.</p>"
+    },
+    "set4_death_of_author": {
+      "section": "SET 4",
+      "label": "Questions 16-20",
+      "title": "The Death of the Author",
+      "html": "<p>Literary theorist Roland Barthes wrote that “the birth of the reader must come at the cost of the death of the author.” By this, he argued that meaning arises from the interpretive activity of readers and appealing to the author’s intent to establish a single, correct reading is a mistake. This concept of “the Death of the Author” shifted authority over meaning from the writer to the reader.</p>\n<p>For instance, a biographical note claiming the writer intended to convey a political message does not limit the text to that single meaning. Or imagine a novel whose narrator sounds like its writer. Even if the two overlap, the critical task is forming meaning by analyzing how the text constructs voice and perspective, not to assume the narrator is the author and then reduce interpretation to the intake of biographical information.</p>\n<p><strong>A</strong> This idea democratizes criticism by inviting multiple analytical readings rather than adhering to an author’s declared aim. <strong>B</strong> However, it is by no means a perfect theory. <strong>C</strong> Critics argue that ignoring authors can erase marginalized voices or obscure power relations. <strong>D</strong> Still, it remains an important argument for interpretive freedom: meaning is made in the encounter between text and readers.</p>"
+    },
+    "set5_ephemeral_art": {
+      "section": "SET 5",
+      "label": "Questions 16-20",
+      "title": "Ephemeral Art",
+      "html": "<p>Ephemeral art refers to artworks intended to last only for a short time. Unlike pieces preserved in galleries and sold for value, ephemeral works are designed to weather, melt, fade, or be dismantled. Ephemeral art varies in its medium, message, and method of destruction.</p>\n<p>A prominent example is the sand mandala. Painstakingly assembled over hours by Tibetan Buddhist monks, it forms a colorful and intricate design, only to be swept away with brooms as if it never existed. This practice signifies the impermanence of life and places value on the ritual of creating rather than the finished product. Ephemeral art is displayed in natural settings as well. Ice sculptures that melt throughout the day make climate and heat visible forces. Arrangements of fallen leaves or rock towers in rivers exist only as long as nature allows.</p>\n<p>Performance art, in essence, is a type of ephemeral art. Even when repeated, performances are never identical, as the artist is never in the same mindset. When performed outdoors or in unconventional spaces, performance art disrupts the routines of passersby and encourages them to appreciate artistic expression outside of a gallery or museum. It reminds viewers that art can emerge—and disappear—from anywhere.</p>"
+    },
+    "set1_schooling_and_education": {
+      "section": "SET 1",
+      "label": "Questions 22-25",
+      "title": "Schooling and Education",
+      "html": "<p>It is commonly believed in the United States that school is where people go to get an education. Nevertheless, it has been said that today children interrupt their education to go to school. The distinction between schooling and education implied by this remark is important.</p>\n<p>Education is much more open-ended and all-inclusive than schooling. Education knows no bounds. It can take place anywhere, whether in the shower or on the job, whether in a kitchen or on a tractor. It includes both the formal learning that takes place in schools and the whole universe of informal learning. The agents of education can range from a revered grandparent to the people debating politics on the radio, from a child to a distinguished scientist. Whereas schooling has a certain predictability, education quite often produces surprises. A chance conversation with a stranger may lead a person to discover how little is known of other religions. People are engaged in education from infancy on. Education, then, is a very broad, inclusive term. It is a lifelong process, a process that starts long before the start of school and one that should be an integral part of one's entire life.</p>\n<p>Schooling, on the other hand, is a specific, formalized process, whose general pattern varies little from one setting to the next. Throughout a country, children arrive at school at approximately the same time, take assigned seats, are taught by an adult, use similar textbooks, do homework, take exams, and so on. The slices of reality that are to be learned, whether they are the alphabet or an understanding of the workings of government, have usually been limited by the boundaries of the subject being taught. For example, high school students know that they are not likely to find out in their classes the truth about political problems in their communities or what the newest filmmakers are experimenting with. There are definite conditions surrounding the formalized process of schooling.</p>"
+    },
+    "set2_plate_tectonics": {
+      "section": "SET 2",
+      "label": "Questions 21-26",
+      "title": "Plate Tectonics",
+      "html": "<p>The hard rigid plates that form the outermost portion of the Earth are about 100 kilometers thick. These plates include both the Earth's crust and the upper mantle. The rocks of the crust are composed mostly of minerals with light elements, like aluminum and sodium, while the mantle contains some heavier elements, like iron and magnesium. Together, the crust and upper mantle that form the surface plates are called the lithosphere. This rigid layer floats on the denser material of the lower mantle like the way a wooden raft floats on a pond. The plates are supported by a weak, plastic layer of the lower mantle called the asthenosphere. Also like a raft on a pond, the lithospheric plates are carried along by slow currents in this more fluid layer beneath them.</p>\n<p>With an understanding of plate tectonics, geologists have put together a new history for the Earth's surface. About 200 million years ago, the plates at the Earth's surface formed a supercontinent called Pangaea. When this supercontinent started to tear apart because of plate movement, Pangaea first broke into two large continental masses with a newly formed sea that grew between the land areas as the depression filled with water. The southern one, which included the modern continents of South America, Africa, Australia, and Antarctica, is called Gondwanaland. The northern one, with North America, Europe, and Asia, is called Laurasia. North America tore away from Europe about 180 million years ago, forming the northern Atlantic Ocean.</p>\n<p>Some of the lithospheric plates carry ocean floor and others carry land masses, or a combination of the two types. The movement of the lithospheric plates is responsible for earthquakes, volcanoes, and the Earth's largest mountain ranges. Current understanding of the interaction between different plates explains why these occur where they do. For example, the edge of the Pacific Ocean has been called the “Ring of Fire” because so many volcanic eruptions and earthquakes happen there. Before the 1960s, geologists could not explain why active volcanoes and strong earthquakes were concentrated in that region. The theory of plate tectonics gave them an answer.</p>"
+    },
+    "set3_state_and_federal_governments": {
+      "section": "SET 3",
+      "label": "Questions 19-24",
+      "title": "State and Federal Governments in the Economy",
+      "html": "<p>In the United States in the early 1800s, individual state governments had more effect on the economy than did the federal government. States chartered manufacturing, banking, mining, and transportation firms and participated in the construction of various internal improvements such as canals, turnpikes, and railroads. The states encouraged internal improvements in two distinct ways: first, by actually establishing state companies to build such improvement; second, by providing part of the capital for mixed public-private companies setting out to make a profit.</p>\n<p>In the early nineteenth century, state governments also engaged in a surprisingly large amount of direct regulatory activity, including extensive licensing and inspection programs. Licensing targets reflected both similarities in and differences between the economy of the nineteenth century and that of today: in the nineteenth century, state regulation through licensing fell especially on peddlers, innkeepers, and retail merchants of various kinds. The perishable commodities of trade generally came under state inspection, and such important frontier staples as lumber and gunpowder were also subject to state control. Finally, state governments experimented with direct labor and business regulation designed to help the individual laborer or consumer, including setting maximum limits on hours of work and restrictions on price-fixing by businesses.</p>\n<p>Although the states dominated economic activity during this period, the federal government was not inactive. Its goals were the facilitation of western settlement and the development of native industries. Toward these ends, the federal government pursued several courses of action. It established a national bank to stabilize banking activities in the country and, in part, to provide a supply of relatively easy money to the frontier, where it was greatly needed for settlement. It permitted access to public western lands on increasingly easy terms, culminating in the Homestead Act of 1862, by which title to land could be claimed on the basis of residence alone. Finally, it set up a system of tariffs that was basically protectionist in effect, although maneuvering for position by various regional interests produced frequent changes in tariff rates throughout the nineteenth century.</p>"
+    },
+    "set4_first_terrestrial_life": {
+      "section": "SET 4",
+      "label": "Questions 21-26",
+      "title": "First Terrestrial Life-Forms",
+      "html": "<p>Life originated in the early seas less than a billion years after Earth was formed. Yet another three billion years were to pass before the first plants and animals appeared on the continents. Life's transition from the sea to the land was perhaps as much of an evolutionary challenge as was the genesis of life.</p>\n<p>What forms of life were able to make such a drastic change in lifestyle? The traditional view of the first terrestrial organisms is based on megafossils, relatively large specimens of essentially whole plants and animals. Vascular plants, related to modern seed plants and ferns, left the first comprehensive megafossil record. Because of this, it has been commonly assumed that the sequence of terrestrialization reflected the evolution of modern terrestrial ecosystems. In this view, primitive vascular plants first colonized the margins of continental waters, followed by animals that fed on the plants, and lastly by animals that preyed on the plant-eaters. Moreover, the megafossils suggest that terrestrial life appeared and diversified explosively near the boundary between the Silurian and the Devonian periods, a little more than 400 million years ago.</p>\n<p>Recently, however, paleontologists have been taking a closer look at the sediments below this Silurian-Devonian geological boundary. It turns out that some fossils can be extracted from these sediments by putting the rocks in an acid bath. The technique has uncovered new evidence from sediments that were deposited near the shores of the ancient oceans: plant microfossils and microscopic pieces of small animals. In many instances the specimens are less than one-tenth of a millimeter in diameter. Although they were entombed in the rocks for hundreds of millions of years, many of the fossils consist of the organic remains of the organism.</p>\n<p>These newly discovered fossils have not only revealed the existence of previously unknown organisms, but have also pushed back these dates for the invasion of land by multicellular organisms. Our views about the nature of the early plant and animal communities are now being revised. And with those revisions come new speculations about the first terrestrial life-forms.</p>"
+    },
+    "set5_american_folk_art_portraits": {
+      "section": "SET 5",
+      "label": "Questions 21-26",
+      "title": "American Folk Art Portraits",
+      "html": "<p>What we today call American folk art was, indeed, art of, by, and for ordinary, everyday folks: who, with increasing prosperity and leisure, created a market for art of all kinds, and especially for portraits. Citizens of prosperous, essentially middle-class republics, whether ancient Romans, seventeenth-century Dutch burghers, or nineteenth-century Americans, have always shown a marked taste for portraiture. Starting in the late eighteenth century, the United States contained increasing numbers of such people, and of the artists who could meet their demands.</p>\n<p>The earliest American folk art portraits come, not surprisingly, from New England, especially Connecticut and Massachusetts, for this was a wealthy and populous region and the center of a strong craft tradition. Within a few decades after the signing of the Declaration of Independence in 1776, the population was pushing westward, and portrait painters could be found at work in western New York, Ohio, Kentucky, Illinois, and Missouri. Midway through its first century as a nation, the United States's population had increased roughly five times, and eleven new states had been added to the original thirteen. During these years the demand for portraits grew and grew eventually to be satisfied by the camera. In 1839 the daguerreotype was introduced to America, ushering in the age of photography, and within a generation the new invention put an end to the popularity of painted portraits. Once again an original portrait became a luxury, commissioned by the wealthy and executed by the professional.</p>\n<p>But in the heyday of portrait painting, from the late eighteenth century until the 1850s, anyone with a modicum of artistic ability could become a limner, as such a portraitist was called. Local craftspeople, sign, coach, and house painters, began to paint portraits as a profitable sideline; sometimes a talented man or woman who began by sketching family members gained a local reputation and was besieged with requests for portraits; artists found it worth their while to pack their paints, canvases, and brushes and to travel the countryside, often combining house decorating with portrait painting.</p>"
+    }
+  },
+  "questions": [
+    {
+      "type": "input",
+      "no": 1,
+      "passage": "set1_internet",
+      "text": "Blank 1: Type the missing letters.",
+      "answer": "ch",
+      "originalNo": 51
+    },
+    {
+      "type": "input",
+      "no": 2,
+      "passage": "set1_internet",
+      "text": "Blank 2: Type the missing letters.",
+      "answer": "e",
+      "originalNo": 52
+    },
+    {
+      "type": "input",
+      "no": 3,
+      "passage": "set1_internet",
+      "text": "Blank 3: Type the missing letters.",
+      "answer": "st",
+      "originalNo": 53
+    },
+    {
+      "type": "input",
+      "no": 4,
+      "passage": "set1_internet",
+      "text": "Blank 4: Type the missing letters.",
+      "answer": "op",
+      "originalNo": 54
+    },
+    {
+      "type": "input",
+      "no": 5,
+      "passage": "set1_internet",
+      "text": "Blank 5: Type the missing letters.",
+      "answer": "ur",
+      "originalNo": 55
+    },
+    {
+      "type": "input",
+      "no": 6,
+      "passage": "set1_internet",
+      "text": "Blank 6: Type the missing letters.",
+      "answer": "aves",
+      "originalNo": 56
+    },
+    {
+      "type": "input",
+      "no": 7,
+      "passage": "set1_internet",
+      "text": "Blank 7: Type the missing letters.",
+      "answer": "ital",
+      "originalNo": 57
+    },
+    {
+      "type": "input",
+      "no": 8,
+      "passage": "set1_internet",
+      "text": "Blank 8: Type the missing letters.",
+      "answer": "anies",
+      "originalNo": 58
+    },
+    {
+      "type": "input",
+      "no": 9,
+      "passage": "set1_internet",
+      "text": "Blank 9: Type the missing letters.",
+      "answer": "is",
+      "originalNo": 59
+    },
+    {
+      "type": "input",
+      "no": 10,
+      "passage": "set1_internet",
+      "text": "Blank 10: Type the missing letters.",
+      "answer": "rove",
+      "originalNo": 60
+    },
+    {
+      "type": "choice",
+      "no": 11,
+      "text": "What is the main purpose of the notice?",
+      "choices": [
+        "To announce longer study room hours during exam week",
+        "To explain why the second floor will be closed",
+        "To ask students to return library books early",
+        "To introduce a new library staff member"
+      ],
+      "answer": "A",
+      "passage": "set1_library_hours"
+    },
+    {
+      "type": "choice",
+      "no": 12,
+      "text": "What must students do before using a group study room?",
+      "choices": [
+        "Borrow markers from the front desk",
+        "Clean the room after midnight",
+        "Reserve a room online",
+        "Pay for a two-hour pass"
+      ],
+      "answer": "C",
+      "passage": "set1_library_hours"
+    },
+    {
+      "type": "choice",
+      "no": 13,
+      "text": "What should students do to receive the discount?",
+      "choices": [
+        "Visit the cafe after 3:00 P.M.",
+        "Show their student ID when ordering",
+        "Buy a drink at the main bookstore",
+        "Register with the dining team online"
+      ],
+      "answer": "B",
+      "passage": "set1_cafe_discount"
+    },
+    {
+      "type": "choice",
+      "no": 14,
+      "text": "Where is the new cafe located?",
+      "choices": [
+        "Inside the main bookstore",
+        "On the second floor of the library",
+        "Next to the student center",
+        "Across from the dining office"
+      ],
+      "answer": "C",
+      "passage": "set1_cafe_discount"
+    },
+    {
+      "type": "choice",
+      "no": 15,
+      "passage": "set1_customer_hotline",
+      "text": "What change will occur starting October 3?",
+      "choices": [
+        "The hotline will open on Sundays.",
+        "The hotline will operate under new hours.",
+        "Representatives will stop answering calls on Saturdays.",
+        "The online help form will no longer be available."
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "choice",
+      "no": 16,
+      "passage": "set1_customer_hotline",
+      "text": "What should customers do outside business hours?",
+      "choices": [
+        "Call the hotline on Sunday",
+        "Wait until Saturday morning",
+        "Use the online help form",
+        "Visit a service representative in person"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "choice",
+      "no": 17,
+      "passage": "set1_urban_sanitation",
+      "text": "What is suggested in the passage about John Snow?",
+      "choices": [
+        "He built London’s modern sewers to carry waste downstream.",
+        "He reduced disease cases by persuading officials to remove the pump handle.",
+        "He introduced a citywide policy requiring households to boil water before daily use.",
+        "He developed a vaccine that gradually stopped the cholera outbreak."
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "choice",
+      "no": 18,
+      "passage": "set1_urban_sanitation",
+      "text": "Why does the author mention pits and open gutters?",
+      "choices": [
+        "To show the influence of Roman aqueducts on medieval European cities",
+        "To contrast modern waste storage with earlier methods of disposal",
+        "To mention the archaeological methods used to excavate medieval European towns",
+        "To imply the historical context that caused the sanitation problems in nineteenth-century European cities"
+      ],
+      "answer": "D"
+    },
+    {
+      "type": "choice",
+      "no": 19,
+      "passage": "set1_urban_sanitation",
+      "text": "The word “conclusive” in the passage is closest in meaning to",
+      "choices": [
+        "decisive",
+        "tentative",
+        "ambiguous",
+        "statistical"
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "choice",
+      "no": 20,
+      "passage": "set1_urban_sanitation",
+      "text": "What event accelerated funding and construction of Bazalgette’s sewer system?",
+      "choices": [
+        "A drought that dried up the River Thames for weeks",
+        "A flood that caused widespread sewage overflow into the streets",
+        "An outbreak of a disease linked to contaminated water",
+        "A crisis involving a foul smell from the River Thames"
+      ],
+      "answer": "D"
+    },
+    {
+      "type": "choice",
+      "no": 21,
+      "passage": "set1_urban_sanitation",
+      "text": "Where would the following sentence best fit in the passage? “Even the members of Parliament soaked curtains in bleach and hung them to mask the stench, and growing press criticism and public petitions pushed the legislature to act.”",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 22,
+      "passage": "set1_schooling_and_education",
+      "text": "What does the author probably mean by using the expression “children interrupt their education to go to school” (line 2)?",
+      "choices": [
+        "Going to several different schools is educationally beneficial.",
+        "School vacations interrupt the continuity of the school year.",
+        "Summer school makes the school year too long.",
+        "All of life is an education."
+      ],
+      "answer": "D"
+    },
+    {
+      "type": "multiple",
+      "no": 23,
+      "passage": "set1_schooling_and_education",
+      "text": "The word “bounds” in line 4 is closest in meaning to",
+      "choices": [
+        "rules",
+        "experience",
+        "limits",
+        "exceptions"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 24,
+      "passage": "set1_schooling_and_education",
+      "text": "The passage supports which of the following conclusions?",
+      "choices": [
+        "Without formal education, people would remain ignorant.",
+        "Education systems need to be radically reformed.",
+        "Going to school is only part of how people become educated.",
+        "Education involves many years of professional training."
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 25,
+      "passage": "set1_schooling_and_education",
+      "text": "The passage is organized by",
+      "choices": [
+        "listing and discussing several educational problems",
+        "contrasting the meanings of two related words",
+        "narrating a story about excellent teachers",
+        "giving examples of different kinds of schools"
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "input",
+      "no": 1,
+      "passage": "set2_moving",
+      "text": "Blank 1: Type the missing letters.",
+      "answer": "viors",
+      "originalNo": 61
+    },
+    {
+      "type": "input",
+      "no": 2,
+      "passage": "set2_moving",
+      "text": "Blank 2: Type the missing letters.",
+      "answer": "el",
+      "originalNo": 62
+    },
+    {
+      "type": "input",
+      "no": 3,
+      "passage": "set2_moving",
+      "text": "Blank 3: Type the missing letters.",
+      "answer": "n",
+      "originalNo": 63
+    },
+    {
+      "type": "input",
+      "no": 4,
+      "passage": "set2_moving",
+      "text": "Blank 4: Type the missing letters.",
+      "answer": "ture",
+      "originalNo": 64
+    },
+    {
+      "type": "input",
+      "no": 5,
+      "passage": "set2_moving",
+      "text": "Blank 5: Type the missing letters.",
+      "answer": "s",
+      "originalNo": 65
+    },
+    {
+      "type": "input",
+      "no": 6,
+      "passage": "set2_moving",
+      "text": "Blank 6: Type the missing letters.",
+      "answer": "ose",
+      "originalNo": 66
+    },
+    {
+      "type": "input",
+      "no": 7,
+      "passage": "set2_moving",
+      "text": "Blank 7: Type the missing letters.",
+      "answer": "and",
+      "originalNo": 67
+    },
+    {
+      "type": "input",
+      "no": 8,
+      "passage": "set2_moving",
+      "text": "Blank 8: Type the missing letters.",
+      "answer": "en",
+      "originalNo": 68
+    },
+    {
+      "type": "input",
+      "no": 9,
+      "passage": "set2_moving",
+      "text": "Blank 9: Type the missing letters.",
+      "answer": "eak",
+      "originalNo": 69
+    },
+    {
+      "type": "input",
+      "no": 10,
+      "passage": "set2_moving",
+      "text": "Blank 10: Type the missing letters.",
+      "answer": "em",
+      "originalNo": 70
+    },
+    {
+      "type": "choice",
+      "no": 11,
+      "text": "Why will the computer lab follow a temporary schedule?",
+      "choices": [
+        "New software will be installed on the computers",
+        "The lab will be moved to the main library",
+        "Students will take exams in Carter Hall",
+        "The printers will be replaced on Thursday"
+      ],
+      "answer": "A",
+      "passage": "set2_lab_schedule_update"
+    },
+    {
+      "type": "choice",
+      "no": 12,
+      "text": "Where can students print assignments before 11:00 A.M.?",
+      "choices": [
+        "In Carter Hall",
+        "In the main library",
+        "At the student center",
+        "In the bookstore"
+      ],
+      "answer": "B",
+      "passage": "set2_lab_schedule_update"
+    },
+    {
+      "type": "choice",
+      "no": 13,
+      "text": "What does the team need to finish today?",
+      "choices": [
+        "The display plan for the science fair",
+        "The final list of visitors",
+        "The supply office schedule",
+        "The classroom seating chart"
+      ],
+      "answer": "A",
+      "passage": "set2_science_fair_messages"
+    },
+    {
+      "type": "choice",
+      "no": 14,
+      "text": "What has Owen already done?",
+      "choices": [
+        "Tested the batteries for the model",
+        "Bought new experiment materials",
+        "Picked up the poster boards",
+        "Finished the demonstration script"
+      ],
+      "answer": "C",
+      "passage": "set2_science_fair_messages"
+    },
+    {
+      "type": "choice",
+      "no": 15,
+      "text": "Why will Owen test the batteries?",
+      "choices": [
+        "To decide whether new ones are needed",
+        "To help Nadia write the display plan",
+        "To return them to the supply office",
+        "To show visitors how the model was built"
+      ],
+      "answer": "A",
+      "passage": "set2_science_fair_messages"
+    },
+    {
+      "type": "multiple",
+      "no": 16,
+      "passage": "set2_roaring_twenties",
+      "text": "The word “diffusion” in the first paragraph is closest in meaning to",
+      "choices": [
+        "concentration",
+        "segregation",
+        "distribution",
+        "formation"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 17,
+      "passage": "set2_roaring_twenties",
+      "text": "Click on the sentence in paragraph 2 that identifies a specific condition that resulted in the widespread availability of consumer goods.",
+      "choices": [
+        "The decade played a central role in the creation of a consumer economy based on mass production, advertising, and credit.",
+        "Factories increased production, allowing goods such as automobiles, household appliances, and radios to become widely available.",
+        "The growth of installment credit encouraged mass consumption, and low interest rates fueled construction, home purchases, and investment.",
+        "The widespread availability of affordable automobiles and installment plans directly facilitated the growth of suburbs, as workers could now easily commute and afford homes outside the urban centers."
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 18,
+      "passage": "set2_roaring_twenties",
+      "text": "What can be inferred about farmers in rural America during the 1920s?",
+      "choices": [
+        "They benefited the most from the decline in consumer prices.",
+        "They did not experience the same level of prosperity as people in cities.",
+        "They did not have access to credit to pay for supplies and equipment.",
+        "They were able to protect themselves through labor union activity."
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 19,
+      "passage": "set2_roaring_twenties",
+      "text": "Why does the author mention the prohibition of alcohol?",
+      "choices": [
+        "To highlight how it boosted industrial productivity and efficiency",
+        "To emphasize the dangers of excessive alcohol consumption",
+        "To show how moral reform movements shaped American values",
+        "To illustrate how policies influenced economic conditions"
+      ],
+      "answer": "D"
+    },
+    {
+      "type": "multiple",
+      "no": 20,
+      "passage": "set2_roaring_twenties",
+      "text": "The passage mentions all of the following as weaknesses of the 1920s American economy EXCEPT",
+      "choices": [
+        "High corporate and consumer debt levels",
+        "Widening disparities in income",
+        "Frequent strikes by powerful labor unions",
+        "Inadequate market oversight"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 21,
+      "passage": "set2_plate_tectonics",
+      "text": "With which of the following topics is the passage mainly concerned?",
+      "choices": [
+        "The contributions of the theory of plate tectonics to geological knowledge",
+        "The mineral composition of the Earth’s crust",
+        "The location of the Earth’s major plates",
+        "The methods used by scientists to measure plate movement"
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "multiple",
+      "no": 22,
+      "passage": "set2_plate_tectonics",
+      "text": "According to the passage, the lithospheric plates are given support by the",
+      "choices": [
+        "upper mantle",
+        "ocean floor",
+        "crust",
+        "asthenosphere"
+      ],
+      "answer": "D"
+    },
+    {
+      "type": "multiple",
+      "no": 23,
+      "passage": "set2_plate_tectonics",
+      "text": "The author compares the relationship between the lithosphere and the asthenosphere to which of the following?",
+      "choices": [
+        "Lava flowing from a volcano",
+        "A boat floating on the water",
+        "A fish swimming in a pond",
+        "The erosion of rocks by running water"
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 24,
+      "passage": "set2_plate_tectonics",
+      "text": "According to the passage, the northern Atlantic Ocean was formed when",
+      "choices": [
+        "Pangaea was created",
+        "plate movement ceased",
+        "Gondwanaland collided with Pangaea",
+        "parts of Laurasia separated from each other"
+      ],
+      "answer": "D"
+    },
+    {
+      "type": "multiple",
+      "no": 25,
+      "passage": "set2_plate_tectonics",
+      "text": "Which of the following can be inferred about the theory of plate tectonics?",
+      "choices": [
+        "It is no longer of great interest to geologists.",
+        "It was first proposed in the 1960’s.",
+        "It fails to explain why earthquakes occur.",
+        "It refutes the theory of the existence of a supercontinent."
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 26,
+      "passage": "set2_plate_tectonics",
+      "text": "The paragraph following the passage most probably discusses",
+      "choices": [
+        "why certain geological events happen where they do",
+        "how geological occurrences have changed over the years",
+        "the most unusual geological developments in the Earth’s history",
+        "the latest innovations in geological measurement"
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "input",
+      "no": 1,
+      "passage": "set3_shift",
+      "text": "Blank 1: Type the missing letters.",
+      "answer": "ople",
+      "originalNo": 71
+    },
+    {
+      "type": "input",
+      "no": 2,
+      "passage": "set3_shift",
+      "text": "Blank 2: Type the missing letters.",
+      "answer": "nting",
+      "originalNo": 72
+    },
+    {
+      "type": "input",
+      "no": 3,
+      "passage": "set3_shift",
+      "text": "Blank 3: Type the missing letters.",
+      "answer": "nd",
+      "originalNo": 73
+    },
+    {
+      "type": "input",
+      "no": 4,
+      "passage": "set3_shift",
+      "text": "Blank 4: Type the missing letters.",
+      "answer": "mals",
+      "originalNo": 74
+    },
+    {
+      "type": "input",
+      "no": 5,
+      "passage": "set3_shift",
+      "text": "Blank 5: Type the missing letters.",
+      "answer": "f",
+      "originalNo": 75
+    },
+    {
+      "type": "input",
+      "no": 6,
+      "passage": "set3_shift",
+      "text": "Blank 6: Type the missing letters.",
+      "answer": "tantly",
+      "originalNo": 76
+    },
+    {
+      "type": "input",
+      "no": 7,
+      "passage": "set3_shift",
+      "text": "Blank 7: Type the missing letters.",
+      "answer": "arch",
+      "originalNo": 77
+    },
+    {
+      "type": "input",
+      "no": 8,
+      "passage": "set3_shift",
+      "text": "Blank 8: Type the missing letters.",
+      "answer": "od",
+      "originalNo": 78
+    },
+    {
+      "type": "input",
+      "no": 9,
+      "passage": "set3_shift",
+      "text": "Blank 9: Type the missing letters.",
+      "answer": "iable",
+      "originalNo": 79
+    },
+    {
+      "type": "input",
+      "no": 10,
+      "passage": "set3_shift",
+      "text": "Blank 10: Type the missing letters.",
+      "answer": "lages",
+      "originalNo": 80
+    },
+    {
+      "type": "choice",
+      "no": 11,
+      "text": "What is the main purpose of the email?",
+      "choices": [
+        "To confirm a workshop registration",
+        "To cancel an academic writing workshop",
+        "To request an essay draft by email",
+        "To announce a new lunch menu"
+      ],
+      "answer": "A",
+      "passage": "set3_workshop_confirmation"
+    },
+    {
+      "type": "choice",
+      "no": 12,
+      "text": "What should Mr. Lee bring to the workshop?",
+      "choices": [
+        "His ID badge and lunch receipt",
+        "A laptop and a printed essay draft",
+        "Snacks for the other participants",
+        "A registration form and a textbook"
+      ],
+      "answer": "B",
+      "passage": "set3_workshop_confirmation"
+    },
+    {
+      "type": "choice",
+      "no": 13,
+      "passage": "set3_art_room_notice",
+      "text": "Why will the art room be closed on Tuesday?",
+      "choices": [
+        "Workers will replace sinks and clean the ventilation system",
+        "A student exhibition will be installed there",
+        "Painting supplies will be moved to the bookstore",
+        "The room will be used for a faculty meeting"
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "choice",
+      "no": 14,
+      "passage": "set3_art_room_notice",
+      "text": "Where should students work on painting projects during the closure?",
+      "choices": [
+        "In the regular art room",
+        "Near the first-floor entrance",
+        "In Room 214",
+        "At the campus bookstore"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 15,
+      "passage": "set3_library_of_congress",
+      "text": "The word “subsequently” in the passage is closest in meaning to",
+      "choices": [
+        "beforehand",
+        "instantly",
+        "meanwhile",
+        "afterward"
+      ],
+      "answer": "D"
+    },
+    {
+      "type": "multiple",
+      "no": 16,
+      "passage": "set3_library_of_congress",
+      "text": "What is indicated about the Library of Congress?",
+      "choices": [
+        "It has the role of a national library but is not formally recognized as one.",
+        "It has played a key role in improving the literacy of Americans.",
+        "It is a major contributor to the cultural identity of the United States.",
+        "It is where new books in America are published."
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "multiple",
+      "no": 17,
+      "passage": "set3_library_of_congress",
+      "text": "Why did America's early leaders want to establish a library?",
+      "choices": [
+        "They had no place to store their book collections.",
+        "They wanted to promote a spirit of democracy.",
+        "They hoped to educate the American public.",
+        "They needed to preserve the nation’s historical records."
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 18,
+      "passage": "set3_library_of_congress",
+      "text": "Why does the author mention the War of 1812?",
+      "choices": [
+        "To describe a major event in early U.S. history",
+        "To show how the British suppressed information",
+        "To highlight a turning point in the Library’s development",
+        "To illustrate the Library’s importance to America’s founding"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 19,
+      "passage": "set3_state_and_federal_governments",
+      "text": "What does the passage mainly discuss?",
+      "choices": [
+        "States’ rights versus federal rights",
+        "The participation of state governments in railroad, canal, and turnpike construction",
+        "The roles of state and federal governments in the economy of the nineteenth century",
+        "Regulatory activity by state governments"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 20,
+      "passage": "set3_state_and_federal_governments",
+      "text": "The word “effect” in line 1 is closest in meaning to",
+      "choices": [
+        "value",
+        "argument",
+        "influence",
+        "restraint"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 21,
+      "passage": "set3_state_and_federal_governments",
+      "text": "All of the following are mentioned in the passage as areas that involved state governments in the nineteenth century EXCEPT",
+      "choices": [
+        "mining",
+        "banking",
+        "manufacturing",
+        "higher education"
+      ],
+      "answer": "D"
+    },
+    {
+      "type": "multiple",
+      "no": 22,
+      "passage": "set3_state_and_federal_governments",
+      "text": "The word “distinct” in line 4 is closest in meaning to",
+      "choices": [
+        "separate",
+        "innovative",
+        "alarming",
+        "provocative"
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "multiple",
+      "no": 23,
+      "passage": "set3_state_and_federal_governments",
+      "text": "According to the passage, which of the following is true of the Homestead Act of 1862?",
+      "choices": [
+        "It made it increasingly possible for settlers to obtain land in the West.",
+        "It was a law first passed by state governments in the West.",
+        "It increased the money supply in the West.",
+        "It established tariffs in a number of regions."
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "multiple",
+      "no": 24,
+      "passage": "set3_state_and_federal_governments",
+      "text": "Which of the following activities was the responsibility of the federal government in the nineteenth century?",
+      "choices": [
+        "Control of the manufacture of gunpowder",
+        "Determining the conditions under which individuals worked",
+        "Regulation of the supply of money",
+        "Inspection of new homes built on western lands"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "input",
+      "no": 1,
+      "passage": "set4_smell",
+      "text": "Blank 1: Type the missing letters.",
+      "answer": "en",
+      "originalNo": 81
+    },
+    {
+      "type": "input",
+      "no": 2,
+      "passage": "set4_smell",
+      "text": "Blank 2: Type the missing letters.",
+      "answer": "athe",
+      "originalNo": 82
+    },
+    {
+      "type": "input",
+      "no": 3,
+      "passage": "set4_smell",
+      "text": "Blank 3: Type the missing letters.",
+      "answer": "ny",
+      "originalNo": 83
+    },
+    {
+      "type": "input",
+      "no": 4,
+      "passage": "set4_smell",
+      "text": "Blank 4: Type the missing letters.",
+      "answer": "avel",
+      "originalNo": 84
+    },
+    {
+      "type": "input",
+      "no": 5,
+      "passage": "set4_smell",
+      "text": "Blank 5: Type the missing letters.",
+      "answer": "he",
+      "originalNo": 85
+    },
+    {
+      "type": "input",
+      "no": 6,
+      "passage": "set4_smell",
+      "text": "Blank 6: Type the missing letters.",
+      "answer": "nd",
+      "originalNo": 86
+    },
+    {
+      "type": "input",
+      "no": 7,
+      "passage": "set4_smell",
+      "text": "Blank 7: Type the missing letters.",
+      "answer": "cial",
+      "originalNo": 87
+    },
+    {
+      "type": "input",
+      "no": 8,
+      "passage": "set4_smell",
+      "text": "Blank 8: Type the missing letters.",
+      "answer": "at",
+      "originalNo": 88
+    },
+    {
+      "type": "input",
+      "no": 9,
+      "passage": "set4_smell",
+      "text": "Blank 9: Type the missing letters.",
+      "answer": "nals",
+      "originalNo": 89
+    },
+    {
+      "type": "input",
+      "no": 10,
+      "passage": "set4_smell",
+      "text": "Blank 10: Type the missing letters.",
+      "answer": "ain",
+      "originalNo": 90
+    },
+    {
+      "type": "choice",
+      "no": 11,
+      "text": "Why has the shipment of GreenPack lunch boxes been delayed?",
+      "choices": [
+        "Some cartons must be relabeled before release",
+        "The products were damaged at the warehouse",
+        "School cafeteria clients changed their orders",
+        "Tracking numbers were sent to the wrong customers"
+      ],
+      "answer": "A",
+      "passage": "set3_greenpack_messages"
+    },
+    {
+      "type": "choice",
+      "no": 12,
+      "text": "What does Maya ask Daniel to emphasize to clients?",
+      "choices": [
+        "They should cancel orders that have not shipped",
+        "The delay does not mean the products are damaged",
+        "New tracking numbers will be available immediately",
+        "The warehouse will stop processing cafeteria orders"
+      ],
+      "answer": "B",
+      "passage": "set3_greenpack_messages"
+    },
+    {
+      "type": "choice",
+      "no": 13,
+      "text": "What can be inferred about Rina's role?",
+      "choices": [
+        "She manages customer-facing online product information",
+        "She inspects cartons at the regional warehouse",
+        "She handles phone calls from cafeteria clients",
+        "She delivers orders to schools in person"
+      ],
+      "answer": "A",
+      "passage": "set3_greenpack_messages"
+    },
+    {
+      "type": "choice",
+      "no": 14,
+      "text": "What is Mr. Alvarez asked to do before attending the training?",
+      "choices": [
+        "Pick up protective goggles from Room 118",
+        "Complete a short online questionnaire",
+        "Reserve a seat in the science building",
+        "Send his employee ID number to Helen Brooks"
+      ],
+      "answer": "B",
+      "passage": "set3_safety_training_confirmation"
+    },
+    {
+      "type": "choice",
+      "no": 15,
+      "text": "Which item will be supplied at the training session?",
+      "choices": [
+        "Closed-toe shoes",
+        "An employee ID card",
+        "Protective goggles",
+        "A printed questionnaire"
+      ],
+      "answer": "C",
+      "passage": "set3_safety_training_confirmation"
+    },
+    {
+      "type": "multiple",
+      "no": 16,
+      "passage": "set4_death_of_author",
+      "text": "Which of the following best states the main idea of the passage?",
+      "choices": [
+        "Critics have little control over how readers perceive literary works.",
+        "A text’s meaning comes from interpretation rather than intentions.",
+        "Authors should always clarify the intended meaning of their texts.",
+        "Narrators are the primary source of meaning in a story."
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 17,
+      "passage": "set4_death_of_author",
+      "text": "The word “adhering” in the passage is closest in meaning to",
+      "choices": [
+        "inducing",
+        "following",
+        "presenting",
+        "questioning"
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 18,
+      "passage": "set4_death_of_author",
+      "text": "Why does the author mention a novel whose narrator sounds like its writer?",
+      "choices": [
+        "To stress that readers should analyze the meaning of the text independently",
+        "To suggest that novels are unreliable when the narrator mirrors the author",
+        "To illustrate that biographical context should take precedence over textual analysis",
+        "To argue that interpreting the text requires knowing the author’s life story"
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "multiple",
+      "no": 19,
+      "passage": "set4_death_of_author",
+      "text": "What can be inferred about Roland Barthes?",
+      "choices": [
+        "He believed that readers are more important than authors in writing literary works.",
+        "He argued that literature should not be a vehicle for political commentary.",
+        "He highlighted the importance of multiple interpretations of a text.",
+        "He identified the limitations of an independent text-based analysis."
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 20,
+      "passage": "set4_death_of_author",
+      "text": "There are four locations [A-D] in the passage that indicate where the following sentence could be added. “Scholars also point out that the absence of a fixed meaning can lead to a kind of interpretive chaos, undermining the possibility of objective literary study.” Where would the sentence best fit?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 21,
+      "passage": "set4_first_terrestrial_life",
+      "text": "The word “drastic” in line 4 is closest in meaning to",
+      "choices": [
+        "widespread",
+        "radical",
+        "progressive",
+        "risky"
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 22,
+      "passage": "set4_first_terrestrial_life",
+      "text": "According to the theory that the author calls “the traditional view,” what was the first form of life to appear on land?",
+      "choices": [
+        "Bacteria",
+        "Meat-eating animals",
+        "Plant-eating animals",
+        "Vascular plants"
+      ],
+      "answer": "D"
+    },
+    {
+      "type": "multiple",
+      "no": 23,
+      "passage": "set4_first_terrestrial_life",
+      "text": "According to the passage, what happened about 400 million years ago?",
+      "choices": [
+        "Many terrestrial life-forms died out.",
+        "New life-forms on land developed at a rapid rate.",
+        "The megafossils were destroyed by floods.",
+        "Life began to develop in the ancient seas."
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 24,
+      "passage": "set4_first_terrestrial_life",
+      "text": "What can be inferred from the passage about the fossils mentioned in lines 17-20?",
+      "choices": [
+        "They have not been helpful in understanding the evolution of terrestrial life.",
+        "They were found in approximately the same numbers as vascular plant fossils.",
+        "They are older than the megafossils.",
+        "They consist of modern life-forms."
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 25,
+      "passage": "set4_first_terrestrial_life",
+      "text": "Which of the following resulted from the discovery of microscopic fossils?",
+      "choices": [
+        "The time estimate for the first appearance of terrestrial life-forms was revised.",
+        "Old techniques for analyzing fossils were found to have new uses.",
+        "The origins of primitive sea life were explained.",
+        "Assumptions about the locations of ancient seas were changed."
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "multiple",
+      "no": 26,
+      "passage": "set4_first_terrestrial_life",
+      "text": "With which of the following conclusions would the author probably agree?",
+      "choices": [
+        "The evolution of terrestrial life was as complicated as the origin of life itself.",
+        "The discovery of microfossils supports the traditional view of how terrestrial life evolved.",
+        "New species have appeared at the same rate over the course of the last 400 million years.",
+        "The technology used by paleontologists is too primitive to make accurate determinations about ages of fossils."
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "input",
+      "no": 1,
+      "passage": "set5_decisions",
+      "text": "Blank 1: Type the missing letters.",
+      "answer": "ten",
+      "originalNo": 91
+    },
+    {
+      "type": "input",
+      "no": 2,
+      "passage": "set5_decisions",
+      "text": "Blank 2: Type the missing letters.",
+      "answer": "nd",
+      "originalNo": 92
+    },
+    {
+      "type": "input",
+      "no": 3,
+      "passage": "set5_decisions",
+      "text": "Blank 3: Type the missing letters.",
+      "answer": "tcuts",
+      "originalNo": 93
+    },
+    {
+      "type": "input",
+      "no": 4,
+      "passage": "set5_decisions",
+      "text": "Blank 4: Type the missing letters.",
+      "answer": "cide",
+      "originalNo": 94
+    },
+    {
+      "type": "input",
+      "no": 5,
+      "passage": "set5_decisions",
+      "text": "Blank 5: Type the missing letters.",
+      "answer": "hout",
+      "originalNo": 95
+    },
+    {
+      "type": "input",
+      "no": 6,
+      "passage": "set5_decisions",
+      "text": "Blank 6: Type the missing letters.",
+      "answer": "ery",
+      "originalNo": 96
+    },
+    {
+      "type": "input",
+      "no": 7,
+      "passage": "set5_decisions",
+      "text": "Blank 7: Type the missing letters.",
+      "answer": "ese",
+      "originalNo": 97
+    },
+    {
+      "type": "input",
+      "no": 8,
+      "passage": "set5_decisions",
+      "text": "Blank 8: Type the missing letters.",
+      "answer": "ve",
+      "originalNo": 98
+    },
+    {
+      "type": "input",
+      "no": 9,
+      "passage": "set5_decisions",
+      "text": "Blank 9: Type the missing letters.",
+      "answer": "ut",
+      "originalNo": 99
+    },
+    {
+      "type": "input",
+      "no": 10,
+      "passage": "set5_decisions",
+      "text": "Blank 10: Type the missing letters.",
+      "answer": "so",
+      "originalNo": 100
+    },
+    {
+      "type": "choice",
+      "no": 11,
+      "text": "What is the main purpose of the email?",
+      "choices": [
+        "To explain a seasonal promotion",
+        "To determine a room preference",
+        "To confirm a reservation change",
+        "To address a customer complaint"
+      ],
+      "answer": "C",
+      "passage": "set5_hotel_request_email"
+    },
+    {
+      "type": "choice",
+      "no": 12,
+      "text": "What does Mr. Lewis ask Ms. Parker to do?",
+      "choices": [
+        "Call a front desk clerk",
+        "Provide a copy of a receipt",
+        "Specify the length of stay",
+        "Pay an outstanding balance"
+      ],
+      "answer": "D",
+      "passage": "set5_hotel_request_email"
+    },
+    {
+      "type": "choice",
+      "no": 13,
+      "text": "What is the main purpose of the post?",
+      "choices": [
+        "To announce a schedule change",
+        "To promote an upcoming event",
+        "To encourage people to try running",
+        "To raise money for charity"
+      ],
+      "answer": "B",
+      "passage": "set5_riverside_fun_run"
+    },
+    {
+      "type": "choice",
+      "no": 14,
+      "text": "What is indicated about the Riverside Fun Run?",
+      "choices": [
+        "It is being held for the first time.",
+        "It offers only one fixed course distance.",
+        "It is accompanied by side events.",
+        "It includes a special race for children."
+      ],
+      "answer": "C",
+      "passage": "set5_riverside_fun_run"
+    },
+    {
+      "type": "choice",
+      "no": 15,
+      "text": "When will the races be held?",
+      "choices": [
+        "April 21",
+        "April 30",
+        "May 5",
+        "May 10"
+      ],
+      "answer": "C",
+      "passage": "set5_riverside_fun_run"
+    },
+    {
+      "type": "multiple",
+      "no": 16,
+      "passage": "set5_ephemeral_art",
+      "text": "The word “dismantled” in the passage is closest in meaning to",
+      "choices": [
+        "constructed",
+        "separated",
+        "remembered",
+        "displayed"
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 17,
+      "passage": "set5_ephemeral_art",
+      "text": "According to the passage, why do Tibetan monks destroy their sand mandalas?",
+      "choices": [
+        "To show that perfection can never be achieved",
+        "To represent the temporary nature of life",
+        "To recognize the importance of nature",
+        "To downplay the value of ritualistic practices"
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 18,
+      "passage": "set5_ephemeral_art",
+      "text": "What is suggested about ephemeral art in nature?",
+      "choices": [
+        "It persists only as long as the environment permits it to.",
+        "It can leave a long-lasting impression on viewers’ minds.",
+        "It is typically destroyed as soon as it is finished.",
+        "It reflects the recurring patterns of nature."
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "multiple",
+      "no": 19,
+      "passage": "set5_ephemeral_art",
+      "text": "Why does the author mention ice sculptures?",
+      "choices": [
+        "To suggest that ice sculptors are highly skilled artists",
+        "To illustrate how art can turn natural forces into visible phenomena",
+        "To highlight the inherent randomness of ephemeral art",
+        "To explain how a work of ephemeral art can be preserved"
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 20,
+      "passage": "set5_ephemeral_art",
+      "text": "What is one effect of outdoor performance art?",
+      "choices": [
+        "It encourages viewers to appreciate art in an unconventional way.",
+        "It reveals the artist’s mindset in real-world contexts.",
+        "It proves that art can be appreciated and sold for value at the same time.",
+        "It draws attention to art’s role in social engagement."
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "multiple",
+      "no": 21,
+      "passage": "set5_american_folk_art_portraits",
+      "text": "In line 3, the author mentions seventeenth-century Dutch burghers as an example of a group that",
+      "choices": [
+        "consisted mainly of self-taught artists",
+        "appreciated portraits",
+        "influenced American folk art",
+        "had little time for the arts"
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 22,
+      "passage": "set5_american_folk_art_portraits",
+      "text": "The word “marked” in line 4 is closest in meaning to",
+      "choices": [
+        "pronounced",
+        "fortunate",
+        "understandable",
+        "mysterious"
+      ],
+      "answer": "A"
+    },
+    {
+      "type": "multiple",
+      "no": 23,
+      "passage": "set5_american_folk_art_portraits",
+      "text": "According to the passage, where were many of the first American folk art portraits painted?",
+      "choices": [
+        "In western New York",
+        "In Illinois and Missouri",
+        "In Connecticut and Massachusetts",
+        "In Ohio"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 24,
+      "passage": "set5_american_folk_art_portraits",
+      "text": "The word “this” in line 8 refers to",
+      "choices": [
+        "a strong craft tradition",
+        "American folk art",
+        "New England",
+        "western New York"
+      ],
+      "answer": "C"
+    },
+    {
+      "type": "multiple",
+      "no": 25,
+      "passage": "set5_american_folk_art_portraits",
+      "text": "How much did the population of the United States increase in the first fifty years following independence?",
+      "choices": [
+        "It became three times larger.",
+        "It became five times larger.",
+        "It became eleven times larger.",
+        "It became thirteen times larger."
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "multiple",
+      "no": 26,
+      "passage": "set5_american_folk_art_portraits",
+      "text": "According to the passage, which of the following contributed to a decline in the demand for painted portrait?",
+      "choices": [
+        "The lack of a strong craft tradition",
+        "The westward migration of many painters",
+        "The growing preference for landscape paintings",
+        "The invention of the camera"
+      ],
+      "answer": "D"
+    }
+  ]
+};
+const questions=DATA.questions,passages=DATA.passages,letters=['A','B','C','D'];
+const answers=Array(questions.length).fill('');
+const SET_TIME_LIMIT=15*60;
+let index=0,activeSetName='SET 1',activeIndexes=[],remainingSeconds=SET_TIME_LIMIT,timerId=null,timerRunning=false;
+const els={sectionLabel:document.querySelector('#sectionLabel'),passageLabel:document.querySelector('#passageLabel'),passageTitle:document.querySelector('#passageTitle'),passageText:document.querySelector('#passageText'),progress:document.querySelector('#progress'),status:document.querySelector('#status'),quiz:document.querySelector('#quiz'),qno:document.querySelector('#qno'),questionText:document.querySelector('#questionText'),answerArea:document.querySelector('#answerArea'),prev:document.querySelector('#prev'),next:document.querySelector('#next'),topMenu:document.querySelector('#topMenu'),topPrev:document.querySelector('#topPrev'),topNext:document.querySelector('#topNext'),startScreen:document.querySelector('#startScreen'),finishScreen:document.querySelector('#finishScreen'),result:document.querySelector('#result'),summary:document.querySelector('#summary'),resultList:document.querySelector('#resultList'),showAnswers:document.querySelector('#showAnswers'),review:document.querySelector('#review'),passageMenu:document.querySelector('#passageMenu')};
+function normalize(v){return String(v||'').trim().toLowerCase()}
+function setIndexes(setName){activeSetName=setName;activeIndexes=questions.map((q,i)=>passages[q.passage].section===setName?i:null).filter(i=>i!==null);index=0}
+function activeGlobalIndex(){return activeIndexes[index]}
+function activeAnswered(){return activeIndexes.filter(i=>String(answers[i]||'').trim()).length}
+function formatTime(seconds){const m=Math.floor(seconds/60),s=seconds%60;return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function updateStatus(){els.status.textContent=formatTime(remainingSeconds)+' · '+activeAnswered()+' answered'}
+function stopTimer(){if(timerId){clearInterval(timerId);timerId=null}timerRunning=false}
+function startTimer(){stopTimer();remainingSeconds=SET_TIME_LIMIT;timerRunning=true;updateStatus();timerId=setInterval(()=>{remainingSeconds=Math.max(0,remainingSeconds-1);updateStatus();if(remainingSeconds<=0){stopTimer();finish(true)}},1000)}
+function setGroups(){const names=[...new Set(Object.values(passages).map(p=>p.section))];return names.map(section=>{const setQuestions=questions.filter(q=>passages[q.passage].section===section);const ids=[...new Set(setQuestions.map(q=>q.passage))];const items=ids.map(id=>{const qs=setQuestions.filter(q=>q.passage===id);return {id,title:passages[id].title,label:passages[id].label,count:qs.length,firstNo:qs[0].no,lastNo:qs[qs.length-1].no}});return {section,count:setQuestions.length,items}})}
+function renderPassageMenu(){els.passageMenu.innerHTML='';setGroups().forEach(g=>{const block=document.createElement('div');block.className='set-block';const title=document.createElement('h3');title.textContent=g.section+' · '+g.count+' questions';const buttons=document.createElement('div');buttons.className='set-buttons';const setBtn=document.createElement('button');setBtn.className='menu-button set-start';setBtn.type='button';setBtn.innerHTML='<strong>Start '+g.section+'</strong><span>From Question 1</span>';setBtn.addEventListener('click',()=>startSet(g.section));buttons.append(setBtn);g.items.forEach(item=>{const b=document.createElement('button');b.className='menu-button';b.type='button';b.innerHTML='<strong>'+item.title+'</strong><span>'+item.label+'</span>';b.addEventListener('click',()=>startPassage(g.section,item.id));buttons.append(b)});block.append(title,buttons);els.passageMenu.append(block)})}
+function showOnly(name){els.startScreen.classList.remove('show');els.finishScreen.classList.remove('show');els.result.classList.remove('show');els.quiz.classList.add('hide');if(name==='quiz')els.quiz.classList.remove('hide');else els[name].classList.add('show')}
+function render(){showOnly('quiz');const globalIndex=activeGlobalIndex(),q=questions[globalIndex],p=passages[q.passage];els.sectionLabel.textContent=p.section;els.passageLabel.textContent=p.label;els.passageTitle.textContent=p.title;els.passageText.innerHTML=p.html;els.qno.textContent='Question '+q.no+' of '+activeIndexes.length;els.progress.textContent=p.section+' · '+(index+1)+' / '+activeIndexes.length;updateStatus();els.questionText.textContent=q.text;els.answerArea.innerHTML='';if(q.type==='input'){const input=document.createElement('input');input.className='answer-input';input.placeholder='missing letters';input.value=answers[globalIndex]||'';input.addEventListener('input',()=>{answers[globalIndex]=input.value.trim();updateStatus()});els.answerArea.append(input);setTimeout(()=>input.focus(),0)}else{q.choices.forEach((choice,i)=>{const b=document.createElement('button');b.className='choice'+(answers[globalIndex]===letters[i]?' selected':'');b.innerHTML='<span class="letter">'+letters[i]+'</span><span>'+choice+'</span>';b.addEventListener('click',()=>{answers[globalIndex]=letters[i];render()});els.answerArea.append(b)})}els.prev.disabled=index===0;els.topPrev.disabled=index===0;els.next.textContent=index===activeIndexes.length-1?'Finish':'Next';els.topNext.textContent=els.next.textContent}
+function startSet(setName){setIndexes(setName);startTimer();render()}
+function startPassage(setName,passageId){setIndexes(setName);const found=activeIndexes.findIndex(i=>questions[i].passage===passageId);index=found>=0?found:0;startTimer();render()}
+function next(){if(index>=activeIndexes.length-1){finish();return}index++;render()}
+function prev(){if(index>0){index--;render()}}
+function finish(timeExpired=false){stopTimer();showOnly('finishScreen');els.sectionLabel.textContent='Finished';els.passageLabel.textContent=activeSetName;els.passageTitle.textContent=timeExpired?activeSetName+' Time Up':activeSetName+' Complete';els.passageText.innerHTML=timeExpired?'<p>Time is up. Use the button on the right to check this SET.</p>':'<p>'+activeSetName+' is complete. Use the button on the right to check this SET.</p>'; els.progress.textContent='Check answers';updateStatus();els.topNext.textContent='Check Answers'}
+function showResult(){stopTimer();let correct=0;els.resultList.innerHTML='';activeIndexes.forEach(globalIndex=>{const q=questions[globalIndex];const ok=normalize(answers[globalIndex])===normalize(q.answer);if(ok)correct++;const item=document.createElement('div');item.className='result-item';item.innerHTML='<strong>Q'+q.no+'. '+q.text+'</strong><br><span class="'+(ok?'ok':'bad')+'">Your answer: '+(answers[globalIndex]||'-')+' / Correct answer: '+q.answer+'</span>';els.resultList.append(item)});els.summary.innerHTML=activeSetName+'<br>Score: '+correct+' / '+activeIndexes.length+'<br>Answered: '+activeAnswered();showOnly('result');els.progress.textContent='Result';els.status.textContent=correct+' / '+activeIndexes.length}
+function reset(){answers.fill('');showStart()}
+function showStart(){stopTimer();remainingSeconds=SET_TIME_LIMIT;showOnly('startScreen');els.sectionLabel.textContent='Ready';els.passageLabel.textContent='SET Select';els.passageTitle.textContent='동성로YBM 스마트토플 김은지';els.passageText.innerHTML='<p>Smart Toefl Reading</p><p>Choose a SET on the right. Each SET ends separately.</p>';els.progress.textContent='Before start';els.status.textContent='15:00';els.topPrev.disabled=true;els.topNext.textContent='Start'}
+renderPassageMenu();setIndexes('SET 1');els.topMenu.onclick=()=>showStart();els.next.onclick=next;els.topNext.onclick=()=>{if(els.startScreen.classList.contains('show'))startSet('SET 1');else if(els.finishScreen.classList.contains('show'))showResult();else next()};els.prev.onclick=prev;els.topPrev.onclick=prev;els.showAnswers.onclick=showResult;els.review.onclick=reset;showStart();</script></body></html>
